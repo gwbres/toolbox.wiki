@@ -2,6 +2,9 @@
 
 Generic HDL simulation library
 
+XSim allows to control a generic test bench to perform any time of analysis on HDL code.
+Stimuli data is written in HDL into a package file.
+
 ### Test bench object
 
 The XSimBench object is a test bench descriptor, it is made of
